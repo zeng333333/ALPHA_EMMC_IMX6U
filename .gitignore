@@ -1,1 +1,9 @@
 pdf/
+
+# 编译产物（make 生成，可随时重建）
+*.o
+*.bin
+*.elf
+*.dis
+*.imx
+obj/
